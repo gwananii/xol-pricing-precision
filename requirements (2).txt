@@ -1,0 +1,11 @@
+# Python 3.10 or later. Versions below are those used in the runs of version 2.1.0;
+# newer versions should also work.
+numpy>=2.4
+scipy>=1.15
+pandas>=3.0
+rdata>=1.1         # reads the R data files (validation and credibility code)
+pyreadr>=0.5       # get_cas_data.py only
+matplotlib>=3.11   # figures only
+pillow>=12.0       # TIFF output for the figures only
+jax>=0.12          # hierarchical Bayesian comparison only
+numpyro>=0.22      # hierarchical Bayesian comparison only
